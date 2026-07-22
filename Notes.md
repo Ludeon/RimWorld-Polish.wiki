@@ -3,14 +3,14 @@
 Przetłumaczony (Oryginalny)
   
  
-## Wyrazy których nie tłumaczymy (Ewentualnie, dajemy polskie końcówki.)
+### Wyrazy których nie tłumaczymy (Ewentualnie, dajemy polskie końcówki.)
 RimWorld (Oraz nazwy DLC!)
 Glitterworld
 Marine, Marines
 Mechanoid
 Thrumbo
   
-## Ogólne  
+### Ogólne  
 * biokodowanie (biocoding)
 * biosygnatura (biosignature)
 * broń dystansowa (ranged weapon)
@@ -47,22 +47,22 @@ Thrumbo
 * zakaż i dopuść (forbit and allow)
 * zysk, przyrost (gain)
   
-# Stany i czynności  
+### Stany i czynności  
 * łowca ludzi (manhunter) -istota w stanie szału polująca na ludzi (stan pojawia się u zwierząt i dzikusów)
 * moder ciała (body moder)
 * purysta ciała (body purist)
 * szlachtownik (slaughterer) -szlachtuje zwierzęta w napadzie gniewu
 * zespół odstawienny (withdrawal)
 
-# Praca i czynność  
+### Praca i czynność  
 *  rzeźnik, ćwiartuje, poćwiartowane (butcher, butchering, butchered)  
 *  rzeźnik, ubija, ubite (slaughterer, slaughtering, slaughtered)  
 *  obdarzający(a) (bestower)
   
-# Miejsca  
+### Miejsca  
 * posterunek (outpost)  
   
-# Przedmioty  
+### Przedmioty  
 * browarnia (brewery)
 * czapka zimowa (tuque)
 * dalekosiężny skaner minerałów (long-range mineral scanner)
@@ -107,7 +107,7 @@ Thrumbo
 * zawalone skały (collapsed rocks)
 * zestaw do szycia
 
-# Rośliny, substancje, jedzenie  
+### Rośliny, substancje, jedzenie  
 * brzeczka (wort)
 * gniazdo (hive)
 * joint, jointy (joint)
@@ -130,7 +130,7 @@ Thrumbo
 * yayo (yayo)
 * zioło (smokeleaf)
 
-# Zwierzęta i inne stworzenia  
+### Zwierzęta i inne stworzenia  
 * archotyczny (Archotech) - Bardzo wysoce rozwinięta cywilizacja, przypominająca w swojej obecnej formie,
                             bardziej superkomputer rozmiarów planety.
                             W gruncie rzeczy, jedna wielka maszyna będąca w stanie tworzyć coś z niczego.
@@ -151,7 +151,7 @@ Thrumbo
 * warg (warg)
 * wybuchowy szczur (boomrat)
   
-# Przyciski główne  
+### Przyciski główne  
 Architekt (Architect)
 Badania (Research)
 Fauna (Wildlife)
@@ -164,7 +164,7 @@ Przydział (Assign)
 Zadania (Quests)
 Zwierzęta (Animals)
 
-# Menu Architekta  
+### Menu Architekta  
 Polecenia (Orders)  
 Strefa (Zone)  
 Struktura (Structure)  
@@ -178,7 +178,7 @@ Rekreacja (Recreation)
 Statek (Ship)  
 Temperatura (Temperature)
 
-# Debugowanie
+### Debugowanie
 Efekt (Mote)
 
 ### Royalty
