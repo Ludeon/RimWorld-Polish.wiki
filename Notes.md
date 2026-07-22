@@ -3,14 +3,14 @@
 Przetłumaczony (Oryginalny)
   
  
-# Wyrazy których nie tłumaczymy (Ewentualnie, dajemy polskie końcówki.)
+## Wyrazy których nie tłumaczymy (Ewentualnie, dajemy polskie końcówki.)
 RimWorld (Oraz nazwy DLC!)
 Glitterworld
 Marine, Marines
 Mechanoid
 Thrumbo
   
-# Ogólne  
+## Ogólne  
 * biokodowanie (biocoding)
 * biosygnatura (biosignature)
 * broń dystansowa (ranged weapon)
