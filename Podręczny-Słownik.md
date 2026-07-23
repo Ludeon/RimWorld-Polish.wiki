@@ -35,7 +35,6 @@ Przetłumaczony (Oryginalny)
 * rozbitek (outlander)
 * SI - sztuczna inteligencja (od AI - artificial intelligence)
 * składowisko (stockpile zone)
-* skupienie psi (psyfocus)
 * strefa (zone)
 * surowy, niewygładzony, nieobrobiony, ew. chropowaty (rough)
 * tryb bojowy (draft)
@@ -116,10 +115,9 @@ Przetłumaczony (Oryginalny)
 * neutroamina (neutroamine)
 * pemikan (pemmican)
 * penoksycylina (penoxycyline)
-* płatki psychitu (flake)
 * pobudzacz (wakeup)
 * produkty odzwierzęce (animal products)
-* psychit (psychite)
+* płatki psychitu (flake)
 * psychit (psychite)
 * sok-go (go-juice)
 * sprasowana maszyneria
@@ -183,6 +181,8 @@ Temperatura (Temperature)
 Efekt (Mote)
 
 ### Royalty
+* skupienie PSI (psyfocus)
+* władacze PSI (psycasters)
 
 ### Ideology
 Pogląd (precept)
